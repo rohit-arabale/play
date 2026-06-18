@@ -1,0 +1,16 @@
+{
+  "name": "bookmark-manager",
+  "version": "1.0.0",
+  "description": "Personal Bookmark Manager with Google OAuth, designed and developed by Rohit",
+  "author": "Rohit",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+} 
